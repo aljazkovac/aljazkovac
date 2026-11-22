@@ -6,12 +6,13 @@ Engineering Manager & Platform Engineering Team Lead based in Sweden.
 
 ## 🛠️ Projects
 
-- [ ] [**pulse-pipeline**](https://github.com/aljazkovac/eat-and-burn) — Personal training, nutrition, and health data pipeline
+- [ ] [**pulse-pipeline**](https://github.com/aljazkovac/pulse-pipeline) — Personal training, nutrition, and health data pipeline
 - [x] [**github-as-code**](https://github.com/aljazkovac/github-as-code) — Declarative GitHub repository & governance management using OpenTofu and GitHub Actions
 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+
 - [Finance for Non-Financial Managers](https://aljazkovac.github.io//posts/finance-for-non-financial-managers/)
 - [Agentic AI](https://aljazkovac.github.io//posts/agentic-ai/)
 - [Spec-Driven Development with Coding Agents](https://aljazkovac.github.io//posts/spec-driven-development/)
