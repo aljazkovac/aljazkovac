@@ -12,9 +12,9 @@ Engineering Manager & Platform Engineering Team Lead based in Sweden.
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Finance for Non-Financial Managers](https://aljazkovac.github.io//posts/finance-for-non-financial-managers/)
-- [Agentic AI](https://aljazkovac.github.io//posts/agentic-ai/)
-- [Spec-Driven Development with Coding Agents](https://aljazkovac.github.io//posts/spec-driven-development/)
-- [Generative AI for Software Development](https://aljazkovac.github.io//posts/generative-ai-for-software-development/)
-- [Building Your Own Database Agent](https://aljazkovac.github.io//posts/building-database-agent/)
+- [Finance for Non-Financial Managers](https://aljazkovac.com/posts/finance-for-non-financial-managers/)
+- [Agentic AI](https://aljazkovac.com/posts/agentic-ai/)
+- [Spec-Driven Development with Coding Agents](https://aljazkovac.com/posts/spec-driven-development/)
+- [Generative AI for Software Development](https://aljazkovac.com/posts/generative-ai-for-software-development/)
+- [Building Your Own Database Agent](https://aljazkovac.com/posts/building-database-agent/)
 <!-- BLOG-POST-LIST:END -->
