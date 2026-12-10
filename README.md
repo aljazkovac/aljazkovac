@@ -2,7 +2,7 @@
 
 Engineering Manager & Platform Engineering Team Lead based in Sweden.
 
-- 🌐 **Blog & Writing:** [aljazkovac.github.io](https://aljazkovac.github.io)
+- 🌐 **Blog & Writing:** [aljazkovac.com](https://aljazkovac.com)
 
 ## 🛠️ Projects
 
